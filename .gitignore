@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Industrial datasets
+data/*.parquet
+data/*.csv
+data/*.xlsx
+
+# Trained models
+*.pkl
+*.joblib
+
+# Exported notebooks
+notebook_case_industry.html
+
+# Compressed files
+*.zip
+*.rar
